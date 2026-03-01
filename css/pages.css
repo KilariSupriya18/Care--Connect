@@ -1,0 +1,731 @@
+/* =========================================
+   TriageBharat – Page Specific Styles
+   ========================================= */
+
+/* ─── Home Page Hero ─────────────────────── */
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 460px;
+    gap: var(--space-8);
+    align-items: center;
+    padding: var(--space-10) 0;
+    position: relative;
+}
+
+.hero-bg-orbs {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+}
+
+.orb-1 {
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 107, 53, 0.12);
+    top: -100px;
+    right: 400px;
+    animation: float 8s ease-in-out infinite;
+}
+
+.orb-2 {
+    width: 300px;
+    height: 300px;
+    background: rgba(26, 60, 110, 0.2);
+    bottom: 0;
+    right: 0;
+    animation: float 10s ease-in-out infinite 2s;
+}
+
+.orb-3 {
+    width: 200px;
+    height: 200px;
+    background: rgba(76, 175, 80, 0.08);
+    top: 50%;
+    left: 30%;
+    animation: float 7s ease-in-out infinite 1s;
+}
+
+.hero-badge {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-6);
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: var(--space-4);
+    animation: glow-saffron 4s ease-in-out infinite;
+}
+
+.hero-subtitle {
+    font-family: var(--font-hindi);
+    font-size: 1.1rem;
+    color: var(--brand-saffron);
+    font-weight: 500;
+    margin-bottom: var(--space-2);
+}
+
+.hero-subtitle-en {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-8);
+}
+
+.hero-actions {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-8);
+}
+
+.hero-stats-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+.hero-stat {
+    text-align: center;
+}
+
+.hero-stat-num {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--brand-saffron);
+}
+
+.hero-stat-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.hero-stat-div {
+    width: 1px;
+    height: 32px;
+    background: var(--border-subtle);
+}
+
+/* Demo Terminal */
+.demo-terminal {
+    padding: var(--space-5);
+    border-radius: var(--radius-xl);
+    min-height: 220px;
+}
+
+.demo-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.demo-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.demo-dots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.demo-dots span:nth-child(1) {
+    color: #E53935;
+}
+
+.demo-dots span:nth-child(2) {
+    color: #FFC107;
+}
+
+.demo-dots span:nth-child(3) {
+    color: #4CAF50;
+}
+
+.demo-lines {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+}
+
+.demo-line {
+    color: var(--text-secondary);
+    opacity: 0;
+}
+
+.demo-line.animated {
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.demo-line.red-line {
+    color: var(--urgency-red);
+    font-weight: 700;
+}
+
+/* Problem Banner */
+.problem-banner {
+    background: linear-gradient(135deg, rgba(26, 60, 110, 0.3), rgba(13, 31, 60, 0.5));
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-8);
+    margin-top: var(--space-10);
+}
+
+.problem-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.problem-card {
+    background: var(--bg-glass);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    text-align: center;
+    border: 1px solid var(--border-subtle);
+    transition: var(--transition-base);
+}
+
+.problem-card:hover {
+    transform: translateY(-4px);
+}
+
+.problem-icon {
+    font-size: 2rem;
+    margin-bottom: var(--space-2);
+}
+
+.problem-stat {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--urgency-red);
+    margin-bottom: var(--space-1);
+}
+
+.problem-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-2);
+}
+
+.problem-fix {
+    font-size: 0.78rem;
+    color: var(--urgency-green);
+    font-weight: 600;
+}
+
+/* Feature Grid */
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-2);
+    text-align: center;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-8);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+}
+
+.feature-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    cursor: pointer;
+    transition: var(--transition-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-medium);
+    box-shadow: var(--shadow-md);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: var(--space-3);
+}
+
+.feature-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    font-weight: 700;
+    margin-bottom: var(--space-2);
+}
+
+.feature-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: var(--space-2);
+}
+
+.feature-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: var(--space-4);
+}
+
+.feature-arrow {
+    position: absolute;
+    bottom: var(--space-4);
+    right: var(--space-5);
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    transition: var(--transition-fast);
+}
+
+.feature-card:hover .feature-arrow {
+    color: var(--brand-saffron);
+    transform: translateX(4px);
+}
+
+/* Flow Section */
+.flow-section {
+    margin-top: var(--space-16);
+}
+
+.flow-steps {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0;
+    justify-content: center;
+    position: relative;
+}
+
+.flow-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    min-width: 100px;
+}
+
+.flow-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--bg-glass);
+    border: 2px solid var(--border-medium);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: var(--space-2);
+    transition: var(--transition-base);
+}
+
+.flow-step:hover .flow-icon {
+    border-color: var(--brand-saffron);
+    background: rgba(255, 107, 53, 0.1);
+}
+
+.flow-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.flow-sub {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.flow-connector {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    padding: 0 var(--space-2);
+    margin-bottom: var(--space-6);
+}
+
+.cta-section {
+    margin-top: var(--space-10);
+}
+
+/* ─── Triage Page ────────────────────────── */
+.mic-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--space-8) 0 var(--space-4);
+}
+
+.mic-btn {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--urgency-red), #C62828);
+    border: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+    transition: var(--transition-base);
+    box-shadow: 0 4px 24px rgba(229, 57, 53, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mic-btn:hover,
+.mic-btn.listening {
+    transform: scale(1.1);
+    animation: mic-pulse 1.5s infinite;
+}
+
+.mic-label {
+    margin-top: var(--space-3);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.sound-wave {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 32px;
+    margin-top: var(--space-3);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.sound-wave.active {
+    opacity: 1;
+}
+
+.wave-bar {
+    width: 4px;
+    background: var(--urgency-red);
+    border-radius: 2px;
+    height: 8px;
+    animation: wave 0.8s ease-in-out infinite;
+}
+
+/* ─── ABHA Page ──────────────────────────── */
+.abha-qr-area {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto var(--space-4);
+    border: 2px solid var(--border-medium);
+    border-radius: var(--radius-xl);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.3s;
+}
+
+.abha-qr-area:hover {
+    border-color: var(--brand-saffron);
+}
+
+.abha-qr-area.scanning {
+    border-color: var(--urgency-green);
+}
+
+.qr-corners {
+    position: absolute;
+    inset: 0;
+}
+
+.corner {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-color: var(--brand-saffron);
+    border-style: solid;
+}
+
+.corner.tl {
+    top: 8px;
+    left: 8px;
+    border-width: 3px 0 0 3px;
+}
+
+.corner.tr {
+    top: 8px;
+    right: 8px;
+    border-width: 3px 3px 0 0;
+}
+
+.corner.bl {
+    bottom: 8px;
+    left: 8px;
+    border-width: 0 0 3px 3px;
+}
+
+.corner.br {
+    bottom: 8px;
+    right: 8px;
+    border-width: 0 3px 3px 0;
+}
+
+.qr-icon {
+    font-size: 3rem;
+    z-index: 1;
+}
+
+.qr-scan-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: rgba(76, 175, 80, 0.8);
+    top: 0;
+    animation: qr-scan 2s linear infinite;
+    display: none;
+}
+
+.abha-qr-area.scanning .qr-scan-line {
+    display: block;
+}
+
+@keyframes qr-scan {
+    0% {
+        top: 0;
+    }
+
+    100% {
+        top: 100%;
+    }
+}
+
+.abha-card {
+    background: linear-gradient(135deg, #1565C0, #0D47A1);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    color: white;
+    box-shadow: var(--shadow-lg);
+}
+
+.abha-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-4);
+}
+
+.abha-logo {
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.abha-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: var(--space-1);
+}
+
+.abha-meta {
+    font-size: 0.8rem;
+    opacity: 0.8;
+    margin-bottom: var(--space-3);
+}
+
+.abha-num {
+    font-size: 0.85rem;
+    font-family: monospace;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 4px 10px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.abha-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--space-4);
+}
+
+.abha-qr-mini {
+    font-size: 1.5rem;
+}
+
+/* ─── Scanner Page ───────────────────────── */
+.scanner-viewport {
+    width: 100%;
+    aspect-ratio: 1;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: var(--radius-xl);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-4);
+}
+
+.scanner-corners {
+    position: absolute;
+    inset: 0;
+}
+
+.sc-corner {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-color: var(--urgency-green);
+    border-style: solid;
+}
+
+.sc-corner.sc-tl {
+    top: 12px;
+    left: 12px;
+    border-width: 4px 0 0 4px;
+}
+
+.sc-corner.sc-tr {
+    top: 12px;
+    right: 12px;
+    border-width: 4px 4px 0 0;
+}
+
+.sc-corner.sc-bl {
+    bottom: 12px;
+    left: 12px;
+    border-width: 0 0 4px 4px;
+}
+
+.sc-corner.sc-br {
+    bottom: 12px;
+    right: 12px;
+    border-width: 0 4px 4px 0;
+}
+
+.scanner-beam {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--urgency-green), transparent);
+    animation: qr-scan 1.5s linear infinite;
+    display: none;
+}
+
+.scanner-placeholder {
+    text-align: center;
+    z-index: 1;
+    padding: var(--space-6);
+}
+
+/* ─── Doctor Dashboard ───────────────────── */
+.current-patient {
+    border: 2px solid var(--urgency-red) !important;
+}
+
+/* ─── Medicine Card ──────────────────────── */
+.medicine-card {
+    transition: var(--transition-base) !important;
+}
+
+.medicine-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.medicine-icon {
+    font-size: 2rem;
+    margin-bottom: var(--space-2);
+}
+
+/* ─── Notification Item ──────────────────── */
+.notif-item:hover {
+    background: var(--bg-card-hover) !important;
+}
+
+.notif-item.unread {
+    border-left-width: 3px !important;
+}
+
+/* ─── Spinner Inline ─────────────────────── */
+.spinner-inline {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    vertical-align: middle;
+    margin-left: 4px;
+}
+
+/* ─── p-3 helper ─────────────────────────── */
+.p-3 {
+    padding: var(--space-3);
+}
+
+.mb-4 {
+    margin-bottom: var(--space-4);
+}
+
+/* ─── Responsive overrides ───────────────── */
+@media (max-width: 1024px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+    }
+
+    .demo-terminal {
+        display: none;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .problem-banner .grid-cols-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

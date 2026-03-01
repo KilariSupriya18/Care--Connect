@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="TriageBharat – India's first AI-powered healthcare triage platform. Voice triage in Hindi/Telugu, Jan Aushadhi generics, ABHA EMR, fake drug scanner, doctor queue, family health hub.">
+  <meta name="theme-color" content="#FF6B35">
+  <title>Care Connect – AI Healthcare for Bharat 🇮🇳</title>
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <style>
+    /* ─── Mobile Sidebar Overlay ─────────── */
+    @media (max-width: 1024px) {
+      #sidebar.mobile-open {
+        display: flex !important;
+        position: fixed;
+        z-index: 1100;
+        height: 100vh;
+        top: 0;
+        box-shadow: var(--shadow-lg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ─── Toast Notifications ─────────────── -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ─── Navbar ──────────────────────────── -->
+  <nav class="navbar">
+    <div class="navbar-brand" onclick="Router.navigate('home')">
+      <div class="navbar-logo">🏥</div>
+      <div class="navbar-title">Triage<span>Bharat</span></div>
+    </div>
+
+    <ul class="navbar-nav">
+      <li><a href="#triage" onclick.prevent>🚨 Triage</a></li>
+      <li><a href="#pharmacy">💊 Jan Aushadhi</a></li>
+      <li><a href="#abha">🪪 ABHA</a></li>
+      <li><a href="#dashboard">👨‍⚕️ Doctor</a></li>
+      <li><a href="#family">👨‍👩‍👧‍👦 Family</a></li>
+    </ul>
+
+    <div class="navbar-actions">
+      <span id="live-clock" style="font-size:0.8rem;color:var(--text-muted);font-family:monospace">--:--</span>
+      <select class="lang-selector" onchange="changeLang(this.value)">
+        <option value="en">🇮🇳 English</option>
+        <option value="hi">🇮🇳 हिंदी</option>
+        <option value="te">🇮🇳 తెలుగు</option>
+        <option value="ta">🇮🇳 தமிழ்</option>
+        <option value="mr">🇮🇳 मराठी</option>
+      </select>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </div>
+  </nav>
+
+  <!-- ─── Sidebar ──────────────────────────── -->
+  <aside class="sidebar" id="sidebar">
+    <!-- Filled by app.js buildSidebar() -->
+  </aside>
+
+  <!-- ─── Main Content ─────────────────────── -->
+  <main class="main-content" id="main-content">
+    <!-- Rendered by Router via JS -->
+  </main>
+
+  <!-- ─── JS: Data Layer (must be first) ───── -->
+  <script src="js/data.js"></script>
+
+  <!-- ─── JS: Router ───────────────────────── -->
+  <script src="js/router.js"></script>
+
+  <!-- ─── JS: Pages ────────────────────────── -->
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/triage.js"></script>
+  <script src="js/pages/abha.js"></script>
+  <script src="js/pages/pharmacy.js"></script>
+  <script src="js/pages/scanner.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/family.js"></script>
+  <script src="js/pages/other-pages.js"></script>
+
+  <!-- ─── JS: App Bootstrap (must be last) ─── -->
+  <script src="js/app.js"></script>
+
+</body>
+
+</html>
